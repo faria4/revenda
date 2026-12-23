@@ -481,9 +481,9 @@ Cupra Tavascan VZ|340|Elétrico|2024-2026|56000|n|2477966a7598|7|suvc|Cupra
 Cupra Ateca|300|2.0 T|2019-2026|44000|n|467596658676|8|suv|Cupra
 Dodge SRT Challenger Hellcat Super Stock Redeye|807|V.8 SC|2020-2023|98000|n|174a92413289|7|coupe|Dodge
 Dodge Durango Citadel|360|V.8|2020-2026|60000|n|468593538687|7|suv|Dodge
-Dodge Charger Scat Pack 4-Door|550|V.6 (2)T + elétrico|2026-2026|67000|n|169694547487|7|fast|Dodge
+Dodge Charger Scat Pack 4-Door|550|IN.6 (2)T|2026-2026|67000|n|169694537487|7|fast|Dodge
 Dodge SRT Durango Hellcat|710|V.8 SC|2021-2026|87000|n|367a92418789|8|suv|Dodge
-Dodge Charger Coupe Scat Pack|550|V.6 (2)T + elétrico|2024-2026|62000|n|167994544287|7|coupe|Dodge
+Dodge Charger Coupe Scat Pack|550|IN.6 (2)T|2024-2026|62000|n|167994534287|7|coupe|Dodge
 Dodge SRT Charger Hellcat Redeye|807|V.8 SC|2021-2023|84000|n|177a92417389|7|sedan|Dodge
 Dodge SRT Challenger Demon|1039|V.8 SC|2023-2023|190000|m|174a92413288|5|coupe|Dodge
 Dodge Charger Scat Pack Widebody|485|V.8|2018-2023|46000|n|167883527367|7|sedan|Dodge
@@ -952,7 +952,7 @@ McLaren Senna|800|V.8 (2)T|2018-2020|1300000|m|1a4a7121218a|2|hyper|McLaren
 McLaren Speedtail|1070|V.8 (2)T + elétrico|2020-2021|2400000|m|1a6a7121218a|2|hyper|McLaren
 McLaren 765LT|765|V.8 (2)T|2020-2022|430000|m|154a7121218a|3|super|McLaren
 McLaren 765LT Spider|765|V.8 (2)T|2021-2022|480000|m|154a7121218a|3|spider|McLaren
-McLaren Elva|815|V.8 (2)T + elétrico|2020-2022|1510000|m|1a6a7121218a|2|spider|McLaren
+McLaren Elva|815|V.8 (2)T|2020-2022|1510000|m|1a6a7121218a|2|spider|McLaren
 McLaren 600LT|600|V.8 (2)T|2018-2020|230000|m|156a7131217a|4|super|McLaren
 McLaren 600LT Spider|600|V.8 (2)T|2019-2020|240000|m|156a7131217a|4|spider|McLaren
 Mercedes-AMG GLC 63s|510|V.8 (2)T|2018-2022|62000|n|347992518769|7|suv|Mercedes-Benz
